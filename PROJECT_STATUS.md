@@ -22,4 +22,5 @@ Substituir os quatro placeholders por artes próprias, testar a montagem de um g
 ## Teste real do motor em 08/12/2026
 - ANTES: carregamento do jogo gerava 3 erros críticos, começando por XML inválido para enum `LogicGroupHint` (`G_CHOQUE` e outros grupos inventados em `YM_ForjaViva.xml`). O erro de localização era consequência da falha de carregar a aventura.
 - CORREÇÃO: enum lido diretamente de `Assembly-CSharp.dll`: valores `None, G1, G2, G3, G4, G5, G6, G7, G8`. Reescrito agrupamento dos 20 resultados com G1..G8, dividindo T3 em duas páginas (5+4). Validação de 27 nós, 20 filtros, 20 saídas e todos os destinos concluída.
-- PENDENTE: testar novamente o carregamento no jogo e o consumo real de carcaça/núcleo. O carregamento anterior também avisou sobre alguns ItemCargo vazios do Golemancer.
+- RETESTE CONCLUÍDO: menu carregado após a correção; log final 0 erros e 0 avisos Warning. O relatório está em auditoria/GameLog_RETEST_FORJA_OK_20261208.txt; processo encerrado.
+- AINDA PENDENTE: testar o ritual em campanha descartável, o consumo real da carcaça/núcleo, os ciclos 3D no mapa e os filtros de ItemCargo, que só alertaram na reconstrução do cache anterior.
