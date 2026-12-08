@@ -185,7 +185,7 @@
   </ITEM_TECH-YM_AMULETO_FORJA_1>
 
   <ITEM_TECH-YM_BOTAS_ARGILA_1 UpgradeCost="1">
-    <DescriptionInfo Name="Botas de Argila aprimorado" Description="Aprimora Botas de Argila." IconName="ITEM_BOTAS_ARGILA"/>
+    <DescriptionInfo Name="Botas de Argila aprimoradas" Description="Aprimora Botas de Argila." IconName="ITEM_BOTAS_ARGILA"/>
     <UpgradeRecipe EssenceBonus="10" AdditionalPrimeRes="1" AdditionalSecRes="1">
       <ItemRecipe Value="ITEM_REC-YM_BOTAS_ARGILA"/>
     </UpgradeRecipe>
@@ -199,7 +199,7 @@
     <ParentItemTech Value="ITEM_TECH-YM_GOLEMS_STONE" />
   </ITEM_TECH-YM_SEIXO_RESEARCH>
   <ITEM_TECH-YM_FERRO_VIDO_RESEARCH UpgradeCost="2">
-    <DescriptionInfo Name="Ferro-Vido" Description="Golem de ferro e pedra. Escudeiro com proteção física alta e capacidade de converter vida em escudo. Protetivo." IconName="GOLEM_FERRO_VIDO_Roster" />
+    <DescriptionInfo Name="Ferro-Vivo" Description="Golem de ferro e pedra. Escudeiro com proteção física alta e capacidade de converter vida em escudo. Protetivo." IconName="GOLEM_FERRO_VIDO_Roster" />
     <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
       <ItemRecipe Value="ITEM_REC-YM_FERRO_VIDO" />
     </UnlockRecipe>
