@@ -31,7 +31,7 @@ Cada golem é um filho, um companheiro de batalha e uma extensão da forja de Yu
 6. Seixo — Pedra Pura + Arenito — Golem de estimação, Carinhoso
 
 **T2 — Feitores (peso 0.70):**
-7. Ferro-Vido — Ferro + Pedra + Carvão — Escudeiro, Protetivo
+7. Ferro-Vivo — Ferro + Pedra + Carvão — Escudeiro, Protetivo
 8. Raiz — Madeira de Dríade + Madeira — Suporte noturno, Sereno
 9. Ossada — Osso + Osso Monstro + Argila — Anti-fera, Territorial
 10. Cristal — Quartzo + Âmbar — Ressoante mental, Ecoico
