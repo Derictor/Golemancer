@@ -29,7 +29,7 @@
     <Entry Key="DES_YM_SEIXO_DES" Val="Golem de pedra pura. Golem de estimação com bônus de sorte. Carinhoso com outros golens." />
     
     <!-- Golens T2 -->
-    <Entry Key="DES_YM_FERRO_VIDO" Val="Ferro-Vido" />
+    <Entry Key="DES_YM_FERRO_VIDO" Val="Ferro-Vivo" />
     <Entry Key="DES_YM_FERRO_VIDO_DES" Val="Golem de ferro e pedra. Escudeiro com proteção física alta e capacidade de converter vida em escudo. Protetivo." />
     <Entry Key="DES_YM_RAIZ" Val="Raiz" />
     <Entry Key="DES_YM_RAIZ_DES" Val="Golem de madeira de dríade. Suporte noturno com regeneração mental. Sereno e imune a moral negativa." />
@@ -130,7 +130,7 @@
     <Entry Key="DES_YM_ESPADA_RUNICA" Val="Espada Runica" />
     <Entry Key="DES_YM_ESPADA_RUNICA_DES" Val="Espada de aço com runas de quartzo e pedra-da-lua. Dano físico e místico." />
     <Entry Key="DES_YM_AMULETO_FORJA" Val="Amuleto da Forja" />
-    <Entry Key="DES_YM_AMULETO_FORJA_DES" Val="Jóia de âmbar e ouro com mithrill. Aumenta fabricação e rituais." />
+    <Entry Key="DES_YM_AMULETO_FORJA_DES" Val="Joia de âmbar e ouro com mithril. Aumenta a fabricação e melhora os rituais." />
     <Entry Key="DES_YM_BOTAS_ARGILA" Val="Botas de Argila" />
     <Entry Key="DES_YM_BOTAS_ARGILA_DES" Val="Botas de argila e madeira. Aumenta movimento e carga do grupo." />
     
@@ -141,9 +141,6 @@
     <Entry Key="DES_YM_SANIDADE_RECOVER_DES" Val="Recupera misticismo e sabedoria com o tempo, reduzindo a corrupção mental." />
     
     <!-- Passivas dos novos itens -->
-    <Entry Key="DES_YM_ESPADA_RUNICA_DES" Val="Espada Runica - Dano físico e místico aumentado." />
-    <Entry Key="DES_YM_AMULETO_FORJA_DES" Val="Amuleto da Forja - Fabricação e rituais aumentados." />
-    <Entry Key="DES_YM_BOTAS_ARGILA_DES" Val="Botas de Argila - Movimento e carga do grupo aumentados." />
     <Entry Key="DES_YM_DAISHO_TECNICA" Val="Corte do Daishō" />
     <Entry Key="DES_YM_DAISHO_TECNICA_DES" Val="Na linha de frente, causa dano físico com a katana. Escala com Força." />
     <Entry Key="DES_YM_WAKIZASHI_TECNICA" Val="Resposta da Wakizashi" />
@@ -304,7 +301,7 @@
     <Entry Key="DES_YM_ESPADA_RUNICA_1_DES" Val="Aprimora Espada Runica." />
     <Entry Key="DES_YM_AMULETO_FORJA_1" Val="Amuleto da Forja aprimorado" />
     <Entry Key="DES_YM_AMULETO_FORJA_1_DES" Val="Aprimora Amuleto da Forja." />
-    <Entry Key="DES_YM_BOTAS_ARGILA_1" Val="Botas de Argila aprimorado" />
+    <Entry Key="DES_YM_BOTAS_ARGILA_1" Val="Botas de Argila aprimoradas" />
     <Entry Key="DES_YM_BOTAS_ARGILA_1_DES" Val="Aprimora Botas de Argila." />
     <Entry Key="DES_YM_SEIXO_RESEARCH" Val="Seixo" />
     <Entry Key="DES_YM_SEIXO_RESEARCH_DES" Val="Golem de pedra pura. Golem de estimação com bônus de sorte. Carinhoso com outros golens." />
