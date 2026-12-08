@@ -40,10 +40,13 @@ namespace GameScript
             LogicModifier modifier, AdvNode node)
         {
             var game = GameInstance.Get();
+            if (game == null || data == null)
+                return;
             lock (game)
             {
                 var group = data.GetMainPlayerGroup();
-                if (group == null || group.abstractGroup || !IsAvailable(game))
+                if (group == null || group.abstractGroup ||
+                    group.ownerID != data.GetMainPlayerID() || !IsAvailable(game))
                     return;
 
                 var subrace = Globals.GetInstanceFromDB<Subrace>(CharacterId);
@@ -75,7 +78,8 @@ namespace GameScript
         {
             var marker = Globals.GetInstanceFromDB<Tag>(RecruitedId);
             var subrace = Globals.GetInstanceFromDB<Subrace>(CharacterId);
-            if (marker == null || subrace == null || game.sharedAttributes.Contains(marker, FInt.ONE))
+            if (game == null || marker == null || subrace == null ||
+                game.sharedAttributes.Contains(marker, FInt.ONE))
                 return false;
 
             foreach (var group in game.GetPlayerGroups())

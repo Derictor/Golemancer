@@ -47,3 +47,9 @@ Validar custo/cartas na criação, evento de Yuri e consumo de componentes dos g
 - Observação de UX: seleção previamente preenchida com custos antigos mostrou 11/7 e Next bloqueado. Usar Auto-select recalculou para 7/7 e liberou Next; Svarog iniciou 0/7. Reavaliar auto-seleção na troca de deuses/perfis. Não alterar automaticamente o perfil/divindade.
 - Não se iniciou campanha. Não se gastaram Pontos Divinos. Saves existentes não foram abertos. Jogo fechado após QA.
 - Permanecem SEM TESTE: frequência empírica em turnos reais, chance por evento no gerador de mapas, eventual repetição no cooperativo, consumo/recompensa das escolhas. A filtragem de chances está verificada estaticamente e sem erro de carga, mas não comprova distribuição temporal de longo prazo.
+
+## Checkpoint — seguranca de recrutamento unico (08/12/2026)
+- ANTES: IsAvailable sem guarda de game, lock(game) sem null e entrega sem checagem explicita de ownerID.
+- AGORA: null guards e verificacao da expedicao dona da recompensa, mantendo chance e turno original. Thea 2 inicializou ate o menu com zero erros e zero warnings; saiu normalmente.
+- DEPOIS: testar em partidas descartaveis recrutamento unico, coop e caso de personagem escolhido na carta inicial que desaparece do grupo.
+- Detalhes no arquivo AUDITORIA_RECRUTAMENTO_2026-12-08.md.
