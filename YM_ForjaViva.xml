@@ -55,58 +55,67 @@
     </nodes>
     <nodes xsi:type="NodeAdventure" ID="3" positionX="1800" positionY="-30" width="350" height="660" image="EV_A_FORJA_VIVA">
       <logic><FilterBlock>
-        <LogicResultAction resultGroup="G_CHOQUE"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_CHOQUE" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_CASCALHO"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_CASCALHO" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_GALHO"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_GALHO" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_LAMPEJO"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_LAMPEJO" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_MASSA"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_MASSA" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_SEIXO"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_SEIXO" /></LogicResultAction>
+        <LogicResultAction resultGroup="G1"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_CHOQUE" /></LogicResultAction>
+        <LogicResultAction resultGroup="G2"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_CASCALHO" /></LogicResultAction>
+        <LogicResultAction resultGroup="G3"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_GALHO" /></LogicResultAction>
+        <LogicResultAction resultGroup="G4"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_LAMPEJO" /></LogicResultAction>
+        <LogicResultAction resultGroup="G5"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_MASSA" /></LogicResultAction>
+        <LogicResultAction resultGroup="G6"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_SEIXO" /></LogicResultAction>
       </FilterBlock></logic>
-      <outputs ownerID="3" targetID="10" fromX="825" fromY="-580" name="Despertar Choque (carcaça + Núcleo T1)." group="G_CHOQUE" />
-      <outputs ownerID="3" targetID="11" fromX="825" fromY="-580" name="Despertar Cascalho (carcaça + Núcleo T1)." group="G_CASCALHO" />
-      <outputs ownerID="3" targetID="12" fromX="825" fromY="-580" name="Despertar Galho (carcaça + Núcleo T1)." group="G_GALHO" />
-      <outputs ownerID="3" targetID="13" fromX="825" fromY="-580" name="Despertar Lâmp-Âmbar (carcaça + Núcleo T1)." group="G_LAMPEJO" />
-      <outputs ownerID="3" targetID="14" fromX="825" fromY="-580" name="Despertar Massa-Mãe (carcaça + Núcleo T1)." group="G_MASSA" />
-      <outputs ownerID="3" targetID="15" fromX="825" fromY="-580" name="Despertar Seixo (carcaça + Núcleo T1)." group="G_SEIXO" />
+      <outputs ownerID="3" targetID="10" fromX="825" fromY="-580" name="Despertar Choque (carcaça + Núcleo T1)." group="G1" />
+      <outputs ownerID="3" targetID="11" fromX="825" fromY="-580" name="Despertar Cascalho (carcaça + Núcleo T1)." group="G2" />
+      <outputs ownerID="3" targetID="12" fromX="825" fromY="-580" name="Despertar Galho (carcaça + Núcleo T1)." group="G3" />
+      <outputs ownerID="3" targetID="13" fromX="825" fromY="-580" name="Despertar Lâmp-Âmbar (carcaça + Núcleo T1)." group="G4" />
+      <outputs ownerID="3" targetID="14" fromX="825" fromY="-580" name="Despertar Massa-Mãe (carcaça + Núcleo T1)." group="G5" />
+      <outputs ownerID="3" targetID="15" fromX="825" fromY="-580" name="Despertar Seixo (carcaça + Núcleo T1)." group="G6" />
       <outputs ownerID="3" targetID="2" fromX="825" fromY="-740" name="Voltar à seleção de níveis." />As peças aguardam seu sopro final. Apenas os modelos com uma carcaça e um Núcleo T1 no inventário da expedição podem ser despertados.
     </nodes>
     <nodes xsi:type="NodeAdventure" ID="4" positionX="2100" positionY="-30" width="350" height="660" image="EV_A_FORJA_VIVA">
       <logic><FilterBlock>
-        <LogicResultAction resultGroup="G_FERRO_VIDO"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_FERRO_VIDO" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_RAIZ"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_RAIZ" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_OSSADA"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_OSSADA" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_CRISTAL"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_CRISTAL" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_PAO_DO_CAMPO"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_PAO_DO_CAMPO" /></LogicResultAction>
+        <LogicResultAction resultGroup="G1"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_FERRO_VIDO" /></LogicResultAction>
+        <LogicResultAction resultGroup="G2"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_RAIZ" /></LogicResultAction>
+        <LogicResultAction resultGroup="G3"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_OSSADA" /></LogicResultAction>
+        <LogicResultAction resultGroup="G4"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_CRISTAL" /></LogicResultAction>
+        <LogicResultAction resultGroup="G5"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_PAO_DO_CAMPO" /></LogicResultAction>
       </FilterBlock></logic>
-      <outputs ownerID="4" targetID="16" fromX="825" fromY="-580" name="Despertar Ferro-Vivo (carcaça + Núcleo T2)." group="G_FERRO_VIDO" />
-      <outputs ownerID="4" targetID="17" fromX="825" fromY="-580" name="Despertar Raiz (carcaça + Núcleo T2)." group="G_RAIZ" />
-      <outputs ownerID="4" targetID="18" fromX="825" fromY="-580" name="Despertar Ossada (carcaça + Núcleo T2)." group="G_OSSADA" />
-      <outputs ownerID="4" targetID="19" fromX="825" fromY="-580" name="Despertar Cristal (carcaça + Núcleo T2)." group="G_CRISTAL" />
-      <outputs ownerID="4" targetID="20" fromX="825" fromY="-580" name="Despertar Pão-do-Campo (carcaça + Núcleo T2)." group="G_PAO_DO_CAMPO" />
+      <outputs ownerID="4" targetID="16" fromX="825" fromY="-580" name="Despertar Ferro-Vivo (carcaça + Núcleo T2)." group="G1" />
+      <outputs ownerID="4" targetID="17" fromX="825" fromY="-580" name="Despertar Raiz (carcaça + Núcleo T2)." group="G2" />
+      <outputs ownerID="4" targetID="18" fromX="825" fromY="-580" name="Despertar Ossada (carcaça + Núcleo T2)." group="G3" />
+      <outputs ownerID="4" targetID="19" fromX="825" fromY="-580" name="Despertar Cristal (carcaça + Núcleo T2)." group="G4" />
+      <outputs ownerID="4" targetID="20" fromX="825" fromY="-580" name="Despertar Pão-do-Campo (carcaça + Núcleo T2)." group="G5" />
       <outputs ownerID="4" targetID="2" fromX="825" fromY="-740" name="Voltar à seleção de níveis." />As peças aguardam seu sopro final. Apenas os modelos com uma carcaça e um Núcleo T2 no inventário da expedição podem ser despertados.
     </nodes>
     <nodes xsi:type="NodeAdventure" ID="5" positionX="2400" positionY="-30" width="350" height="660" image="EV_A_FORJA_VIVA">
       <logic><FilterBlock>
-        <LogicResultAction resultGroup="G_MURALHA"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_MURALHA" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_VIUVA"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_VIUVA" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_VEJO"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_VEJO" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_AGULHA"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_AGULHA" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_FERREIRO"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_FERREIRO" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_OBSIDIANA"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_OBSIDIANA" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_SANGUE"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_SANGUE" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_NEBULINA"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_NEBULINA" /></LogicResultAction>
-        <LogicResultAction resultGroup="G_FUNGO"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_FUNGO" /></LogicResultAction>
+        <LogicResultAction resultGroup="G1"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_MURALHA" /></LogicResultAction>
+        <LogicResultAction resultGroup="G2"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_VIUVA" /></LogicResultAction>
+        <LogicResultAction resultGroup="G3"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_VEJO" /></LogicResultAction>
+        <LogicResultAction resultGroup="G4"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_AGULHA" /></LogicResultAction>
+        <LogicResultAction resultGroup="G5"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_FERREIRO" /></LogicResultAction>
       </FilterBlock></logic>
-      <outputs ownerID="5" targetID="21" fromX="825" fromY="-580" name="Despertar Muralha (carcaça + Núcleo T3)." group="G_MURALHA" />
-      <outputs ownerID="5" targetID="22" fromX="825" fromY="-580" name="Despertar Viúva-de-Cedro (carcaça + Núcleo T3)." group="G_VIUVA" />
-      <outputs ownerID="5" targetID="23" fromX="825" fromY="-580" name="Despertar Veio (carcaça + Núcleo T3)." group="G_VEJO" />
-      <outputs ownerID="5" targetID="24" fromX="825" fromY="-580" name="Despertar Agulha (carcaça + Núcleo T3)." group="G_AGULHA" />
-      <outputs ownerID="5" targetID="25" fromX="825" fromY="-580" name="Despertar Ferreiro (carcaça + Núcleo T3)." group="G_FERREIRO" />
-      <outputs ownerID="5" targetID="26" fromX="825" fromY="-580" name="Despertar Obsidiana (carcaça + Núcleo T3)." group="G_OBSIDIANA" />
-      <outputs ownerID="5" targetID="27" fromX="825" fromY="-580" name="Despertar Sangue (carcaça + Núcleo T3)." group="G_SANGUE" />
-      <outputs ownerID="5" targetID="28" fromX="825" fromY="-580" name="Despertar Nebulina (carcaça + Núcleo T3)." group="G_NEBULINA" />
-      <outputs ownerID="5" targetID="29" fromX="825" fromY="-580" name="Despertar Fungo (carcaça + Núcleo T3)." group="G_FUNGO" />
-      <outputs ownerID="5" targetID="2" fromX="825" fromY="-740" name="Voltar à seleção de níveis." />As peças aguardam seu sopro final. Apenas os modelos com uma carcaça e um Núcleo T3 no inventário da expedição podem ser despertados.
+      <outputs ownerID="5" targetID="21" fromX="825" fromY="-580" name="Despertar Muralha (carcaça + Núcleo T3)." group="G1" />
+      <outputs ownerID="5" targetID="22" fromX="825" fromY="-580" name="Despertar Viúva-de-Cedro (carcaça + Núcleo T3)." group="G2" />
+      <outputs ownerID="5" targetID="23" fromX="825" fromY="-580" name="Despertar Veio (carcaça + Núcleo T3)." group="G3" />
+      <outputs ownerID="5" targetID="24" fromX="825" fromY="-580" name="Despertar Agulha (carcaça + Núcleo T3)." group="G4" />
+      <outputs ownerID="5" targetID="25" fromX="825" fromY="-580" name="Despertar Ferreiro (carcaça + Núcleo T3)." group="G5" />
+      <outputs ownerID="5" targetID="7" fromX="825" fromY="-740" name="Mais golens superiores (T3)" />
+      <outputs ownerID="5" targetID="2" fromX="825" fromY="-820" name="Voltar à seleção de níveis." />
+Escolha a carcaça e o núcleo T3 adequados para o despertar.
+    </nodes>
+    <nodes xsi:type="NodeAdventure" ID="7" positionX="3000" positionY="-30" width="350" height="660" image="EV_A_FORJA_VIVA">
+      <logic><FilterBlock>
+        <LogicResultAction resultGroup="G1"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_OBSIDIANA" /></LogicResultAction>
+        <LogicResultAction resultGroup="G2"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_SANGUE" /></LogicResultAction>
+        <LogicResultAction resultGroup="G3"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_NEBULINA" /></LogicResultAction>
+        <LogicResultAction resultGroup="G4"><scriptCallWithTag scriptName="FRA_YM_HasAssemblyParts" tag="SUBRACE-GOLEM_FUNGO" /></LogicResultAction>
+      </FilterBlock></logic>
+      <outputs ownerID="7" targetID="26" fromX="825" fromY="-580" name="Despertar Obsidiana (carcaça + Núcleo T3)." group="G1" />
+      <outputs ownerID="7" targetID="27" fromX="825" fromY="-580" name="Despertar Sangue (carcaça + Núcleo T3)." group="G2" />
+      <outputs ownerID="7" targetID="28" fromX="825" fromY="-580" name="Despertar Nebulina (carcaça + Núcleo T3)." group="G3" />
+      <outputs ownerID="7" targetID="29" fromX="825" fromY="-580" name="Despertar Fungo (carcaça + Núcleo T3)." group="G4" />
+      <outputs ownerID="7" targetID="5" fromX="825" fromY="-740" name="Voltar aos primeiros golens T3" />
+      <outputs ownerID="7" targetID="2" fromX="825" fromY="-820" name="Voltar à seleção de níveis." />
+Outras carcaças superiores estão disponíveis para o ritual.
     </nodes>
     <nodes xsi:type="NodeAdventureEnd" ID="6" positionX="1400" positionY="-30" width="350" height="660" linkedEventUniqueID="0" />
     <nodes xsi:type="NodeAdventure" ID="10" positionX="2050" positionY="-30" width="350" height="660" image="EV_A_FORJA_VIVA">

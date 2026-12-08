@@ -18,3 +18,8 @@ Substituir os quatro placeholders por artes próprias, testar a montagem de um g
 - Alterações de mapa 3D = repouso, movimento e reações; habilidades/som de combate = interface de cartas.
 - Publicar mudanças em branches experimentais primeiro, nunca afirmar integração in-game sem teste real.
 - Encerrar Thea 2 após os testes, deixando o executável fechado.
+
+## Teste real do motor em 08/12/2026
+- ANTES: carregamento do jogo gerava 3 erros críticos, começando por XML inválido para enum `LogicGroupHint` (`G_CHOQUE` e outros grupos inventados em `YM_ForjaViva.xml`). O erro de localização era consequência da falha de carregar a aventura.
+- CORREÇÃO: enum lido diretamente de `Assembly-CSharp.dll`: valores `None, G1, G2, G3, G4, G5, G6, G7, G8`. Reescrito agrupamento dos 20 resultados com G1..G8, dividindo T3 em duas páginas (5+4). Validação de 27 nós, 20 filtros, 20 saídas e todos os destinos concluída.
+- PENDENTE: testar novamente o carregamento no jogo e o consumo real de carcaça/núcleo. O carregamento anterior também avisou sobre alguns ItemCargo vazios do Golemancer.
