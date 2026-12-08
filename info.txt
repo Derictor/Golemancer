@@ -162,4 +162,10 @@ O QUE O MOD ADICIONA
   <IMAGE Name="YM_Arma_CHICOTE_Arte" Path="Images/Interface/Items/YM_Arma_CHICOTE_Arte.png" MemoryStorage="true" TagMode="false" EventImage="false" />
   <IMAGE Name="YM_Arma_CHICOTE_REFORCADO" Path="Images/Interface/Items/YM_Arma_CHICOTE_REFORCADO.png" MemoryStorage="true" TagMode="false" EventImage="false" />
   <IMAGE Name="YM_Arma_CHICOTE_REFORCADO_Arte" Path="Images/Interface/Items/YM_Arma_CHICOTE_REFORCADO_Arte.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+
+  <!-- Assets provisórios de compatibilidade; substituir por artes originais -->
+  <IMAGE Name="GOLEM_ESTALO_Roster" Path="Images/Interface/Roster/GOLEM_CHOQUE_Roster.png" Model="Rocker" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="GOLEM_TERRA_VIVA_Roster" Path="Images/Interface/Roster/GOLEM_MASSA_Roster.png" Model="MudTroll" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="GOLEM_FANTASMA_DE_FORG_Roster" Path="Images/Interface/Roster/GOLEM_NEBULINA_Roster.png" Model="Ghost" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <IMAGE Name="GOLEM_GEMEO_Roster" Path="Images/Interface/Roster/GOLEM_SEIXO_Roster.png" Model="Rocker" MemoryStorage="true" TagMode="false" EventImage="false" />
 </ModInfo>
