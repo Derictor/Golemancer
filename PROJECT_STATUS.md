@@ -33,3 +33,8 @@ Yuri tinha carta inicial de custo 3 e domínio Magia, apesar da maior ligação 
 Carta Yuri UnlockCost=8, UseCost=4, domínio Luz (Svarog). Recrutamento por evento permanece possível, mas a rolagem passa a 13%, preservando limite mínimo 22. O evento de Forja Viva para criação manual NÃO recebeu sorteio aleatório.
 ### DEPOIS
 Validar custo/cartas na criação, evento de Yuri e consumo de componentes dos golens; os ritos manuais devem continuar acessíveis quando possuírem materiais.
+
+
+### Ajuste do custo de desbloqueio (conferência visual)
+- God Points observados no perfil: 2. Yuri passa a UnlockCost 2 e UseCost 4, domínio Luz. A alteração da chance de encontro (13%, desde o turno 22) permanece.
+- Teste da carta por Svarog ainda pendente.
