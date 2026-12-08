@@ -24,3 +24,12 @@ Substituir os quatro placeholders por artes próprias, testar a montagem de um g
 - CORREÇÃO: enum lido diretamente de `Assembly-CSharp.dll`: valores `None, G1, G2, G3, G4, G5, G6, G7, G8`. Reescrito agrupamento dos 20 resultados com G1..G8, dividindo T3 em duas páginas (5+4). Validação de 27 nós, 20 filtros, 20 saídas e todos os destinos concluída.
 - RETESTE CONCLUÍDO: menu carregado após a correção; log final 0 erros e 0 avisos Warning. O relatório está em auditoria/GameLog_RETEST_FORJA_OK_20261208.txt; processo encerrado.
 - AINDA PENDENTE: testar o ritual em campanha descartável, o consumo real da carcaça/núcleo, os ciclos 3D no mapa e os filtros de ItemCargo, que só alertaram na reconstrução do cache anterior.
+
+
+## Balanceamento dos eventos e cartas iniciais — 2026-12-08
+### ANTES
+Yuri tinha carta inicial de custo 3 e domínio Magia, apesar da maior ligação temática à forja. Recrutamento casual usa chance de 25% após o turno mínimo 22.
+### AGORA (candidato)
+Carta Yuri UnlockCost=8, UseCost=4, domínio Luz (Svarog). Recrutamento por evento permanece possível, mas a rolagem passa a 13%, preservando limite mínimo 22. O evento de Forja Viva para criação manual NÃO recebeu sorteio aleatório.
+### DEPOIS
+Validar custo/cartas na criação, evento de Yuri e consumo de componentes dos golens; os ritos manuais devem continuar acessíveis quando possuírem materiais.

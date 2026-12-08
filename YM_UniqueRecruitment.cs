@@ -32,7 +32,7 @@ namespace GameScript
         {
             var game = GameInstance.Get();
             return IsAvailable(game) &&
-                Random.Range(0, 100) < 25;
+                Random.Range(0, 100) < 13;
         }
 
         [ScriptAttribute(null)]
