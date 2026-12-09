@@ -4,7 +4,7 @@
     <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
     <SkillSubskill Value="SUBSKILL-ADD_CRAFTING" />
     <SkillSubskill Value="SUBSKILL-ADD_RITUALS" />
-    <SkillGroupFilter Value="Fallback" />
+    <SkillGroupFilter Value="ClassGolemancer" />
   </SKILL-YURI_CLASSE>
   <SKILL-YURI_FORJA_VIVA Rarity="0">
     <DescriptionInfo Name="DES_YURI_FORJA_VIVA" Description="DES_YURI_FORJA_VIVA_DES" IconName="SKILL_YURI_FORJA_VIVA" />
@@ -226,14 +226,14 @@
     <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
     <SkillSubskill Value="SUBSKILL-ADD_INTELLIGENCE" />
     <SkillSubskill Value="SUBSKILL-ADD_WISDOM" />
-    <SkillGroupFilter Value="Fallback" />
+    <SkillGroupFilter Value="HalfArgila" />
   </SKILL-HALF_ARGILA_CLASSE>
   <SKILL-HALF_BRASA_CLASSE Rarity="0">
     <DescriptionInfo Name="DES_HALF_BRASA" Description="DES_HALF_BRASA_DES" IconName="HALF_BRASA_Classe" />
     <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
     <SkillSubskill Value="SUBSKILL-ADD_WISDOM" />
     <SkillSubskill Value="SUBSKILL-ADD_MYSTICISM" />
-    <SkillGroupFilter Value="Fallback" />
+    <SkillGroupFilter Value="HalfBrasa" />
   </SKILL-HALF_BRASA_CLASSE>
   <SKILL-PERS_LEAL Rarity="0">
     <DescriptionInfo Name="DES_YM_PERS_LEAL" Description="DES_YM_PERS_LEAL_DES" IconName="SKILL_PERS_LEAL" />
@@ -303,14 +303,14 @@
     <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
     <SkillSubskill Value="SUBSKILL-ADD_WEAK_STRENGTH" />
     <SkillSubskill Value="SUBSKILL-ADD_INTELLIGENCE" />
-    <SkillGroupFilter Value="Fallback" />
+    <SkillGroupFilter Value="HalfObsidiana" />
   </SKILL-HALF_OBSIDIANA_CLASSE>
   <SKILL-HALF_NEBULINA_CLASSE Rarity="0">
     <DescriptionInfo Name="DES_HALF_NEBULINA" Description="DES_HALF_NEBULINA_DES" IconName="HALF_NEBULINA_Classe" />
     <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
     <SkillSubskill Value="SUBSKILL-ADD_WISDOM" />
     <SkillSubskill Value="SUBSKILL-ADD_MYSTICISM" />
-    <SkillGroupFilter Value="Fallback" />
+    <SkillGroupFilter Value="HalfNebulina" />
   </SKILL-HALF_NEBULINA_CLASSE>
   <SKILL-YM_ITEM_ESPADA_RUNICA Rarity="0">
     <DescriptionInfo Name="DES_YM_ESPADA_RUNICA" Description="DES_YM_ESPADA_RUNICA_DES" IconName="YM_ESPADA_RUNICA_Icon" />

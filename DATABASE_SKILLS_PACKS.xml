@@ -7,7 +7,7 @@
     <GuarantedSkill Value="SKILL-YURI_BATISMO" />
     <GuarantedSkill Value="SKILL-YURI_APRENDIZ" />
     <SkillGroupFilters>
-      <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
+      <SkillGroupSingleFilter Name="ClassGolemancer" Requirement="NecessaryType" />
     </SkillGroupFilters>
   </SKILL_PACK-YURI_CLASSE>
   <SKILL_PACK-YURI_AVANCO>
@@ -219,7 +219,7 @@
     <RarityRange MinimumCount="0" MaximumCount="0" />
     <GuarantedSkill Value="SKILL-HALF_ARGILA_CLASSE" />
     <SkillGroupFilters>
-      <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
+      <SkillGroupSingleFilter Name="HalfArgila" Requirement="NecessaryType" />
     </SkillGroupFilters>
   </SKILL_PACK-HALF_ARGILA_CLASSE>
   <SKILL_PACK-HALF_ARGILA_AVANCO>
@@ -232,7 +232,7 @@
     <RarityRange MinimumCount="0" MaximumCount="0" />
     <GuarantedSkill Value="SKILL-HALF_BRASA_CLASSE" />
     <SkillGroupFilters>
-      <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
+      <SkillGroupSingleFilter Name="HalfBrasa" Requirement="NecessaryType" />
     </SkillGroupFilters>
   </SKILL_PACK-HALF_BRASA_CLASSE>
   <SKILL_PACK-HALF_BRASA_AVANCO>
@@ -280,7 +280,7 @@
     <RarityRange MinimumCount="0" MaximumCount="0" />
     <GuarantedSkill Value="SKILL-HALF_OBSIDIANA_CLASSE" />
     <SkillGroupFilters>
-      <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
+      <SkillGroupSingleFilter Name="HalfObsidiana" Requirement="NecessaryType" />
     </SkillGroupFilters>
   </SKILL_PACK-HALF_OBSIDIANA_CLASSE>
   <SKILL_PACK-HALF_OBSIDIANA_AVANCO>
@@ -294,7 +294,7 @@
     <RarityRange MinimumCount="0" MaximumCount="0" />
     <GuarantedSkill Value="SKILL-HALF_NEBULINA_CLASSE" />
     <SkillGroupFilters>
-      <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
+      <SkillGroupSingleFilter Name="HalfNebulina" Requirement="NecessaryType" />
     </SkillGroupFilters>
   </SKILL_PACK-HALF_NEBULINA_CLASSE>
   <SKILL_PACK-HALF_NEBULINA_AVANCO>

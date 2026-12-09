@@ -1,0 +1,88 @@
+{
+  "mod": "Golemancer",
+  "status": "OFFLINE EXPERIMENT - not installed",
+  "class_links_verified": {
+    "SKILL_PACK-YURI_CLASSE": "SUBRACE-YURI_MIZUKI",
+    "SKILL_PACK-HALF_ARGILA_CLASSE": "SUBRACE-HALF_ARGILA",
+    "SKILL_PACK-HALF_BRASA_CLASSE": "SUBRACE-HALF_BRASA",
+    "SKILL_PACK-HALF_OBSIDIANA_CLASSE": "SUBRACE-HALF_OBSIDIANA",
+    "SKILL_PACK-HALF_NEBULINA_CLASSE": "SUBRACE-HALF_NEBULINA"
+  },
+  "localization_keys_verified": [
+    "DES_YURI_CLASSE",
+    "DES_YURI_CLASSE_DES",
+    "DES_HALF_BRASA",
+    "DES_HALF_BRASA_DES"
+  ],
+  "localization_runtime": "NOT TESTED; screenshots showing DES_* could reflect an older mod or language cache",
+  "class_packs_preserved": [
+    "SKILL_PACK-YURI_CLASSE",
+    "SKILL_PACK-HALF_ARGILA_CLASSE",
+    "SKILL_PACK-HALF_BRASA_CLASSE",
+    "SKILL_PACK-HALF_OBSIDIANA_CLASSE",
+    "SKILL_PACK-HALF_NEBULINA_CLASSE"
+  ],
+  "changes": [
+    {
+      "file": "DATABASE_SKILLS_PACKS.xml",
+      "definition": "SKILL_PACK-YURI_CLASSE",
+      "from": "Fallback",
+      "to": "ClassGolemancer"
+    },
+    {
+      "file": "DATABASE_SKILLS_PACKS.xml",
+      "definition": "SKILL_PACK-HALF_ARGILA_CLASSE",
+      "from": "Fallback",
+      "to": "HalfArgila"
+    },
+    {
+      "file": "DATABASE_SKILLS_PACKS.xml",
+      "definition": "SKILL_PACK-HALF_BRASA_CLASSE",
+      "from": "Fallback",
+      "to": "HalfBrasa"
+    },
+    {
+      "file": "DATABASE_SKILLS_PACKS.xml",
+      "definition": "SKILL_PACK-HALF_OBSIDIANA_CLASSE",
+      "from": "Fallback",
+      "to": "HalfObsidiana"
+    },
+    {
+      "file": "DATABASE_SKILLS_PACKS.xml",
+      "definition": "SKILL_PACK-HALF_NEBULINA_CLASSE",
+      "from": "Fallback",
+      "to": "HalfNebulina"
+    },
+    {
+      "file": "DATABASE_SKILLS_1_NATURAL.xml",
+      "definition": "SKILL-YURI_CLASSE",
+      "from": "Fallback",
+      "to": "ClassGolemancer"
+    },
+    {
+      "file": "DATABASE_SKILLS_1_NATURAL.xml",
+      "definition": "SKILL-HALF_ARGILA_CLASSE",
+      "from": "Fallback",
+      "to": "HalfArgila"
+    },
+    {
+      "file": "DATABASE_SKILLS_1_NATURAL.xml",
+      "definition": "SKILL-HALF_BRASA_CLASSE",
+      "from": "Fallback",
+      "to": "HalfBrasa"
+    },
+    {
+      "file": "DATABASE_SKILLS_1_NATURAL.xml",
+      "definition": "SKILL-HALF_OBSIDIANA_CLASSE",
+      "from": "Fallback",
+      "to": "HalfObsidiana"
+    },
+    {
+      "file": "DATABASE_SKILLS_1_NATURAL.xml",
+      "definition": "SKILL-HALF_NEBULINA_CLASSE",
+      "from": "Fallback",
+      "to": "HalfNebulina"
+    }
+  ],
+  "mechanics_preserved": true
+}
