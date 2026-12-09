@@ -32,3 +32,9 @@ Os prints enviados mostram símbolos de classe genéricos e identificadores crus
 7. Avaliar também os filtros `Fallback` presentes em Vampiros e Pugilista em lotes independentes, sem replicar cegamente a mesma alteração.
 
 **Estado:** diagnóstico confirmado em XML e patch estático preparado; efeitos em jogo ainda NÃO validados.
+
+## 2026-12-09 — teste de regressão independente acrescentado
+- ANTES: mudanças de filtros válidas em XML, mas sem teste automatizado versionado que comparasse com a base anterior.
+- AGORA: tools/test_class_filter_isolation.py compara com o commit original, verifica cada ClassSkills, mantém todos os GuarantedSkill e exige que Subrace, localização e TraitCards sejam idênticos. No Golemancer passou 5 pacotes / 9 skills; BlackDrs 1 pacote / 3 skills. Nenhum efeito ou subskill foi modificado.
+- Auditoria cruzada dos cinco mods instalados: 38 pacotes Fallback (FantasticCreaturesPlus 27, Golemancer 5, BlackDrs 1, VampirosDoPactoRubro 3, PugilistaDoCaos 2). Esses números são inventário de risco, NÃO comprovam vazamento de skills no motor.
+- DEPOIS: campanha QA A/B real por classe e raça, validar tanto ausência de habilidades de outro mod como manutenção das classes legítimas. Sem instalação do piloto antes de backup.
